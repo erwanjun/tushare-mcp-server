@@ -1,0 +1,1213 @@
+{
+  "fund_basic": {
+    "title": "基金列表",
+    "doc_id": 19,
+    "description": "获取公募基金数据列表，包括场内和场外基金",
+    "file": "0019_基金列表.md",
+    "category": "基金数据"
+  },
+  "stock_basic": {
+    "title": "股票列表",
+    "doc_id": 25,
+    "description": "获取基础信息数据，包括股票代码、名称、上市日期、退市日期等",
+    "file": "0025_股票列表.md",
+    "category": "沪深股票"
+  },
+  "trade_cal": {
+    "title": "交易日历",
+    "doc_id": 26,
+    "description": "获取各大交易所交易日历数据,默认提取的是上交所",
+    "file": "0026_交易日历.md",
+    "category": "交易日历"
+  },
+  "daily": {
+    "title": "历史日线",
+    "doc_id": 27,
+    "description": "获取股票行情数据，或通过[**通用行情接口**](https://tushare.pro/document/2?doc_id=109)获取数据，包含了前后复权数据",
+    "file": "0027_历史日线.md",
+    "category": "沪深股票"
+  },
+  "adj_factor": {
+    "title": "复权因子",
+    "doc_id": 28,
+    "description": "本接口由Tushare自行生产，获取股票复权因子，可提取单只股票全部历史复权因子，也可以提取单日全部股票的复权因子。",
+    "file": "0028_复权因子.md",
+    "category": "沪深股票"
+  },
+  "daily_basic": {
+    "title": "每日指标",
+    "doc_id": 32,
+    "description": "获取全部股票每日重要的基本面指标，可用于选股分析、报表展示等。单次请求最大返回6000条数据，可按日线循环提取全部历史。",
+    "file": "0032_每日指标.md",
+    "category": "沪深股票"
+  },
+  "income": {
+    "title": "利润表",
+    "doc_id": 33,
+    "description": "获取上市公司财务利润表数据",
+    "file": "0033_利润表.md",
+    "category": "财务数据"
+  },
+  "balancesheet": {
+    "title": "资产负债表",
+    "doc_id": 36,
+    "description": "获取上市公司资产负债表",
+    "file": "0036_资产负债表.md",
+    "category": "财务数据"
+  },
+  "cashflow": {
+    "title": "现金流量表",
+    "doc_id": 44,
+    "description": "获取上市公司现金流量表",
+    "file": "0044_现金流量表.md",
+    "category": "财务数据"
+  },
+  "forecast": {
+    "title": "业绩预告",
+    "doc_id": 45,
+    "description": "获取业绩预告数据",
+    "file": "0045_业绩预告.md",
+    "category": "财务数据"
+  },
+  "express": {
+    "title": "业绩快报",
+    "doc_id": 46,
+    "description": "获取上市公司业绩快报",
+    "file": "0046_业绩快报.md",
+    "category": "财务数据"
+  },
+  "moneyflow_hsgt": {
+    "title": "沪深港通资金流向",
+    "doc_id": 47,
+    "description": "获取沪股通、深股通、港股通每日资金流向数据，每次最多返回300条记录，总量不限制。",
+    "file": "0047_沪深港通资金流向.md",
+    "category": "资金流向"
+  },
+  "hsgt_top10": {
+    "title": "沪深股通十大成交股",
+    "doc_id": 48,
+    "description": "获取沪股通、深股通每日前十大成交详细数据，每天18~20点之间完成当日更新",
+    "file": "0048_沪深股通十大成交股.md",
+    "category": "市场参考"
+  },
+  "ggt_top10": {
+    "title": "港股通十大成交股",
+    "doc_id": 49,
+    "description": "获取港股通每日成交数据，其中包括沪市、深市详细数据，每天18~20点之间完成当日更新",
+    "file": "0049_港股通十大成交股.md",
+    "category": "市场参考"
+  },
+  "margin": {
+    "title": "融资融券交易汇总",
+    "doc_id": 58,
+    "description": "获取融资融券每日交易汇总数据",
+    "file": "0058_融资融券交易汇总.md",
+    "category": "市场参考"
+  },
+  "margin_detail": {
+    "title": "融资融券交易明细",
+    "doc_id": 59,
+    "description": "获取沪深两市每日融资融券明细",
+    "file": "0059_融资融券交易明细.md",
+    "category": "市场参考"
+  },
+  "top10_holders": {
+    "title": "前十大股东",
+    "doc_id": 61,
+    "description": "获取上市公司前十大股东数据，包括持有数量和比例等信息",
+    "file": "0061_前十大股东.md",
+    "category": "其他"
+  },
+  "top10_floatholders": {
+    "title": "前十大流通股东",
+    "doc_id": 62,
+    "description": "获取上市公司前十大流通股东数据",
+    "file": "0062_前十大流通股东.md",
+    "category": "其他"
+  },
+  "fina_indicator": {
+    "title": "财务指标数据",
+    "doc_id": 79,
+    "description": "获取上市公司财务指标数据，为避免服务器压力，现阶段每次请求最多返回100条记录，可通过设置日期多次请求获取更多数据。",
+    "file": "0079_财务指标数据.md",
+    "category": "财务数据"
+  },
+  "fina_audit": {
+    "title": "财务审计意见",
+    "doc_id": 80,
+    "description": "获取上市公司定期财务审计意见数据",
+    "file": "0080_财务审计意见.md",
+    "category": "财务数据"
+  },
+  "fina_mainbz": {
+    "title": "主营业务构成",
+    "doc_id": 81,
+    "description": "获得上市公司主营业务构成，分地区和产品两种方式",
+    "file": "0081_主营业务构成.md",
+    "category": "财务数据"
+  },
+  "index_basic": {
+    "title": "指数基本信息",
+    "doc_id": 94,
+    "description": "获取指数基础信息。",
+    "file": "0094_指数基本信息.md",
+    "category": "指数数据"
+  },
+  "index_daily": {
+    "title": "指数日线行情",
+    "doc_id": 95,
+    "description": "获取指数每日行情，还可以通过bar接口获取。由于服务器压力，目前规则是单次调取最多取8000行记录，可以设置start和end日期补全。指数行情也可以通过[**通用行情接口**](https://tushare.pro/document/2",
+    "file": "0095_指数日线行情.md",
+    "category": "指数数据"
+  },
+  "index_weight": {
+    "title": "指数成分和权重",
+    "doc_id": 96,
+    "description": "获取各类指数成分和权重，**月度数据** ，建议输入参数里开始日期和结束日分别输入当月第一天和最后一天的日期。",
+    "file": "0096_指数成分和权重.md",
+    "category": "指数数据"
+  },
+  "namechange": {
+    "title": "股票曾用名",
+    "doc_id": 100,
+    "description": "历史名称变更记录",
+    "file": "0100_股票曾用名.md",
+    "category": "沪深股票"
+  },
+  "dividend": {
+    "title": "分红送股数据",
+    "doc_id": 103,
+    "description": "分红送股数据",
+    "file": "0103_分红送股数据.md",
+    "category": "沪深股票"
+  },
+  "top_list": {
+    "title": "龙虎榜每日统计",
+    "doc_id": 106,
+    "description": "龙虎榜每日交易明细",
+    "file": "0106_龙虎榜每日统计.md",
+    "category": "市场参考"
+  },
+  "top_inst": {
+    "title": "龙虎榜机构交易",
+    "doc_id": 107,
+    "description": "龙虎榜机构成交明细",
+    "file": "0107_龙虎榜机构交易.md",
+    "category": "市场参考"
+  },
+  "pro_bar": {
+    "title": "通用行情接口",
+    "doc_id": 109,
+    "description": "",
+    "file": "0109_通用行情接口.md",
+    "category": "沪深股票"
+  },
+  "pledge_stat": {
+    "title": "股权质押统计",
+    "doc_id": 110,
+    "description": "获取股票质押统计数据",
+    "file": "0110_股权质押统计.md",
+    "category": "市场参考"
+  },
+  "pledge_detail": {
+    "title": "股权质押明细",
+    "doc_id": 111,
+    "description": "获取股票质押明细数据",
+    "file": "0111_股权质押明细.md",
+    "category": "市场参考"
+  },
+  "stock_company": {
+    "title": "上市公司基本信息",
+    "doc_id": 112,
+    "description": "获取上市公司基础信息，单次提取4500条，可以根据交易所分批提取",
+    "file": "0112_上市公司基本信息.md",
+    "category": "沪深股票"
+  },
+  "fund_company": {
+    "title": "基金管理人",
+    "doc_id": 118,
+    "description": "获取公募基金管理人列表",
+    "file": "0118_基金管理人.md",
+    "category": "基金数据"
+  },
+  "fund_nav": {
+    "title": "基金净值",
+    "doc_id": 119,
+    "description": "获取公募基金净值数据",
+    "file": "0119_基金净值.md",
+    "category": "基金数据"
+  },
+  "fund_div": {
+    "title": "基金分红",
+    "doc_id": 120,
+    "description": "获取公募基金分红数据",
+    "file": "0120_基金分红.md",
+    "category": "基金数据"
+  },
+  "fund_portfolio": {
+    "title": "基金持仓",
+    "doc_id": 121,
+    "description": "获取公募基金持仓数据，季度更新",
+    "file": "0121_基金持仓.md",
+    "category": "基金数据"
+  },
+  "new_share": {
+    "title": "IPO新股上市",
+    "doc_id": 123,
+    "description": "获取新股上市列表数据",
+    "file": "0123_IPO新股上市.md",
+    "category": "沪深股票"
+  },
+  "repurchase": {
+    "title": "股票回购",
+    "doc_id": 124,
+    "description": "获取上市公司回购股票数据",
+    "file": "0124_股票回购.md",
+    "category": "沪深股票"
+  },
+  "fund_daily": {
+    "title": "ETF日线行情",
+    "doc_id": 127,
+    "description": "获取ETF行情每日收盘后成交数据，历史超过10年",
+    "file": "0127_ETF日线行情.md",
+    "category": "基金数据"
+  },
+  "index_dailybasic": {
+    "title": "大盘指数每日指标",
+    "doc_id": 128,
+    "description": "目前只提供上证综指，深证成指，上证50，中证500，中小板指，创业板指的每日指标数据",
+    "file": "0128_大盘指数每日指标.md",
+    "category": "指数数据"
+  },
+  "fut_basic": {
+    "title": "期货合约信息",
+    "doc_id": 135,
+    "description": "获取期货合约列表数据",
+    "file": "0135_期货合约信息.md",
+    "category": "期货数据"
+  },
+  "trade_cal__期货交易日历": {
+    "title": "期货交易日历",
+    "doc_id": 137,
+    "description": "获取各大期货交易所交易日历数据",
+    "file": "0137_期货交易日历.md",
+    "category": "交易日历"
+  },
+  "fut_daily": {
+    "title": "期货日线行情",
+    "doc_id": 138,
+    "description": "期货日线行情数据",
+    "file": "0138_期货日线行情.md",
+    "category": "期货数据"
+  },
+  "fut_holding": {
+    "title": "期货每日持仓排名",
+    "doc_id": 139,
+    "description": "获取每日成交持仓排名数据",
+    "file": "0139_期货每日持仓排名.md",
+    "category": "期货数据"
+  },
+  "fut_wsr": {
+    "title": "期货仓单日报",
+    "doc_id": 140,
+    "description": "获取仓单日报数据，了解各仓库/厂库的仓单变化",
+    "file": "0140_期货仓单日报.md",
+    "category": "期货数据"
+  },
+  "fut_settle": {
+    "title": "期货每日结算参数",
+    "doc_id": 141,
+    "description": "获取每日结算参数数据，包括交易和交割费率等",
+    "file": "0141_期货每日结算参数.md",
+    "category": "期货数据"
+  },
+  "news": {
+    "title": "新闻快讯",
+    "doc_id": 143,
+    "description": "获取主流新闻网站的快讯新闻数据,提供超过6年以上历史新闻。",
+    "file": "0143_新闻快讯.md",
+    "category": "新闻公告"
+  },
+  "weekly": {
+    "title": "周线行情",
+    "doc_id": 144,
+    "description": "获取A股周线行情，本接口每周最后一个交易日更新，如需要使用每天更新的周线数据，请使用[日度更新的周线行情接口](https://tushare.pro/document/2?doc_id=336)。",
+    "file": "0144_周线行情.md",
+    "category": "沪深股票"
+  },
+  "monthly": {
+    "title": "月线行情",
+    "doc_id": 145,
+    "description": "获取A股月线数据",
+    "file": "0145_月线行情.md",
+    "category": "沪深股票"
+  },
+  "pro_bar__复权行情": {
+    "title": "复权行情",
+    "doc_id": 146,
+    "description": "",
+    "file": "0146_复权行情.md",
+    "category": "沪深股票"
+  },
+  "shibor": {
+    "title": "Shibor利率",
+    "doc_id": 149,
+    "description": "shibor利率",
+    "file": "0149_Shibor利率.md",
+    "category": "宏观经济"
+  },
+  "shibor_quote": {
+    "title": "Shibor报价数据",
+    "doc_id": 150,
+    "description": "Shibor报价数据",
+    "file": "0150_Shibor报价数据.md",
+    "category": "宏观经济"
+  },
+  "shibor_lpr": {
+    "title": "LPR贷款基础利率",
+    "doc_id": 151,
+    "description": "LPR贷款基础利率",
+    "file": "0151_LPR贷款基础利率.md",
+    "category": "宏观经济"
+  },
+  "libor": {
+    "title": "Libor利率",
+    "doc_id": 152,
+    "description": "Libor拆借利率",
+    "file": "0152_Libor利率.md",
+    "category": "宏观经济"
+  },
+  "hibor": {
+    "title": "Hibor利率",
+    "doc_id": 153,
+    "description": "Hibor利率",
+    "file": "0153_Hibor利率.md",
+    "category": "宏观经济"
+  },
+  "cctv_news": {
+    "title": "新闻联播文字稿",
+    "doc_id": 154,
+    "description": "获取新闻联播文字稿数据，数据开始于2017年。",
+    "file": "0154_新闻联播文字稿.md",
+    "category": "新闻公告"
+  },
+  "index_daily__南华期货指数行情": {
+    "title": "南华期货指数行情",
+    "doc_id": 155,
+    "description": "获取南华指数每日行情，指数行情也可以通过[**通用行情接口**](https://tushare.pro/document/2?doc_id=109)获取数据．",
+    "file": "0155_南华期货指数行情.md",
+    "category": "指数数据"
+  },
+  "opt_basic": {
+    "title": "期权合约信息",
+    "doc_id": 158,
+    "description": "获取期权合约信息",
+    "file": "0158_期权合约信息.md",
+    "category": "期权数据"
+  },
+  "opt_daily": {
+    "title": "期权日线行情",
+    "doc_id": 159,
+    "description": "获取期权日线行情",
+    "file": "0159_期权日线行情.md",
+    "category": "期权数据"
+  },
+  "share_float": {
+    "title": "限售股解禁",
+    "doc_id": 160,
+    "description": "获取限售股解禁",
+    "file": "0160_限售股解禁.md",
+    "category": "沪深股票"
+  },
+  "block_trade": {
+    "title": "大宗交易",
+    "doc_id": 161,
+    "description": "大宗交易",
+    "file": "0161_大宗交易.md",
+    "category": "市场参考"
+  },
+  "disclosure_date": {
+    "title": "财报披露日期表",
+    "doc_id": 162,
+    "description": "获取财报披露计划日期",
+    "file": "0162_财报披露日期表.md",
+    "category": "财务数据"
+  },
+  "stk_holdernumber": {
+    "title": "股东人数",
+    "doc_id": 166,
+    "description": "获取上市公司股东户数数据，数据不定期公布",
+    "file": "0166_股东人数.md",
+    "category": "沪深股票"
+  },
+  "moneyflow": {
+    "title": "个股资金流向",
+    "doc_id": 170,
+    "description": "获取沪深A股票资金流向数据，分析大单小单成交情况，用于判别资金动向，数据开始于2010年。",
+    "file": "0170_个股资金流向.md",
+    "category": "资金流向"
+  },
+  "index_weekly": {
+    "title": "指数周线行情",
+    "doc_id": 171,
+    "description": "获取指数周线行情",
+    "file": "0171_指数周线行情.md",
+    "category": "指数数据"
+  },
+  "index_monthly": {
+    "title": "指数月线行情",
+    "doc_id": 172,
+    "description": "获取指数月线行情,每月更新一次",
+    "file": "0172_指数月线行情.md",
+    "category": "指数数据"
+  },
+  "wz_index": {
+    "title": "温州民间借贷利率",
+    "doc_id": 173,
+    "description": "温州民间借贷利率，即温州指数",
+    "file": "0173_温州民间借贷利率.md",
+    "category": "宏观经济"
+  },
+  "stk_holdertrade": {
+    "title": "股东增减持",
+    "doc_id": 175,
+    "description": "获取上市公司增减持数据，了解重要股东近期及历史上的股份增减变化",
+    "file": "0175_股东增减持.md",
+    "category": "沪深股票"
+  },
+  "anns_d": {
+    "title": "上市公司公告",
+    "doc_id": 176,
+    "description": "获取全量公告数据，提供pdf下载URL",
+    "file": "0176_上市公司公告.md",
+    "category": "新闻公告"
+  },
+  "fx_obasic": {
+    "title": "外汇基础信息",
+    "doc_id": 178,
+    "description": "获取海外外汇基础信息，目前只有FXCM交易商的数据",
+    "file": "0178_外汇基础信息.md",
+    "category": "外汇数据"
+  },
+  "fx_daily": {
+    "title": "外汇日线行情",
+    "doc_id": 179,
+    "description": "获取外汇日线行情",
+    "file": "0179_外汇日线行情.md",
+    "category": "外汇数据"
+  },
+  "index_classify": {
+    "title": "申万行业分类",
+    "doc_id": 181,
+    "description": "获取申万行业分类，可以获取申万2014年版本（28个一级分类，104个二级分类，227个三级分类）和2021年本版（31个一级分类，134个二级分类，346个三级分类）列表信息",
+    "file": "0181_申万行业分类.md",
+    "category": "指数数据"
+  },
+  "stk_limit": {
+    "title": "每日涨跌停价格",
+    "doc_id": 183,
+    "description": "获取全市场（包含A/B股和基金）每日涨跌停价格，包括涨停价格，跌停价格等，每个交易日8点40左右更新当日股票涨跌停价格。",
+    "file": "0183_每日涨跌停价格.md",
+    "category": "沪深股票"
+  },
+  "cb_basic": {
+    "title": "可转债基础信息",
+    "doc_id": 185,
+    "description": "获取可转债基本信息",
+    "file": "0185_可转债基础信息.md",
+    "category": "债券/可转债"
+  },
+  "cb_issue": {
+    "title": "可转债发行",
+    "doc_id": 186,
+    "description": "获取可转债发行数据",
+    "file": "0186_可转债发行.md",
+    "category": "债券/可转债"
+  },
+  "cb_daily": {
+    "title": "可转债行情",
+    "doc_id": 187,
+    "description": "获取可转债行情",
+    "file": "0187_可转债行情.md",
+    "category": "债券/可转债"
+  },
+  "hk_hold": {
+    "title": "沪深股通持股明细",
+    "doc_id": 188,
+    "description": "获取沪深港股通持股明细，数据来源港交所。",
+    "file": "0188_沪深股通持股明细.md",
+    "category": "市场参考"
+  },
+  "fut_mapping": {
+    "title": "期货主力与连续合约",
+    "doc_id": 189,
+    "description": "获取期货主力（或连续）合约与月合约映射数据",
+    "file": "0189_期货主力与连续合约.md",
+    "category": "期货数据"
+  },
+  "hk_basic": {
+    "title": "港股基础信息",
+    "doc_id": 191,
+    "description": "获取港股列表信息",
+    "file": "0191_港股基础信息.md",
+    "category": "港股数据"
+  },
+  "hk_daily": {
+    "title": "港股日线行情",
+    "doc_id": 192,
+    "description": "获取港股每日增量和历史行情，每日18点左右更新当日数据",
+    "file": "0192_港股日线行情.md",
+    "category": "港股数据"
+  },
+  "stk_managers": {
+    "title": "上市公司管理层",
+    "doc_id": 193,
+    "description": "获取上市公司管理层",
+    "file": "0193_上市公司管理层.md",
+    "category": "沪深股票"
+  },
+  "stk_rewards": {
+    "title": "管理层薪酬和持股",
+    "doc_id": 194,
+    "description": "获取上市公司管理层薪酬和持股",
+    "file": "0194_管理层薪酬和持股.md",
+    "category": "沪深股票"
+  },
+  "major_news": {
+    "title": "新闻通讯长篇",
+    "doc_id": 195,
+    "description": "获取长篇通讯信息，覆盖主要新闻资讯网站，提供超过8年历史新闻。",
+    "file": "0195_新闻通讯长篇.md",
+    "category": "新闻公告"
+  },
+  "ggt_daily": {
+    "title": "港股通每日成交统计",
+    "doc_id": 196,
+    "description": "获取港股通每日成交信息，数据从2014年开始",
+    "file": "0196_港股通每日成交统计.md",
+    "category": "市场参考"
+  },
+  "ggt_monthly": {
+    "title": "港股通每月成交统计",
+    "doc_id": 197,
+    "description": "港股通每月成交信息，数据从2014年开始",
+    "file": "0197_港股通每月成交统计.md",
+    "category": "市场参考"
+  },
+  "fund_adj": {
+    "title": "ETF复权因子",
+    "doc_id": 199,
+    "description": "获取基金复权因子，用于计算基金复权行情",
+    "file": "0199_ETF复权因子.md",
+    "category": "基金数据"
+  },
+  "yc_cb": {
+    "title": "国债收益率曲线",
+    "doc_id": 201,
+    "description": "获取中债收益率曲线，目前可获取中债国债收益率曲线即期和到期收益率曲线数据",
+    "file": "0201_国债收益率曲线.md",
+    "category": "债券/可转债"
+  },
+  "fund_share": {
+    "title": "基金规模",
+    "doc_id": 207,
+    "description": "获取基金规模数据，包含上海和深圳ETF基金",
+    "file": "0207_基金规模.md",
+    "category": "基金数据"
+  },
+  "fund_manager": {
+    "title": "基金经理",
+    "doc_id": 208,
+    "description": "获取公募基金经理数据，包括基金经理简历等数据",
+    "file": "0208_基金经理.md",
+    "category": "基金数据"
+  },
+  "index_global": {
+    "title": "国际主要指数",
+    "doc_id": 211,
+    "description": "获取国际主要指数日线行情",
+    "file": "0211_国际主要指数.md",
+    "category": "指数数据"
+  },
+  "suspend_d": {
+    "title": "每日停复牌信息",
+    "doc_id": 214,
+    "description": "按日期方式获取股票每日停复牌信息",
+    "file": "0214_每日停复牌信息.md",
+    "category": "沪深股票"
+  },
+  "daily_info": {
+    "title": "沪深市场每日交易统计",
+    "doc_id": 215,
+    "description": "获取交易所股票交易统计，包括各板块明细",
+    "file": "0215_沪深市场每日交易统计.md",
+    "category": "沪深股票"
+  },
+  "us_tycr": {
+    "title": "美国国债收益率曲线",
+    "doc_id": 219,
+    "description": "获取美国每日国债收益率曲线利率",
+    "file": "0219_美国国债收益率曲线.md",
+    "category": "宏观经济"
+  },
+  "cn_gdp": {
+    "title": "国内生产总值GDP",
+    "doc_id": 227,
+    "description": "获取国民经济之GDP数据",
+    "file": "0227_国内生产总值GDP.md",
+    "category": "宏观经济"
+  },
+  "cn_cpi": {
+    "title": "居民消费价格指数CPI",
+    "doc_id": 228,
+    "description": "获取CPI居民消费价格数据，包括全国、城市和农村的数据",
+    "file": "0228_居民消费价格指数CPI.md",
+    "category": "宏观经济"
+  },
+  "cn_m": {
+    "title": "货币供应量月",
+    "doc_id": 242,
+    "description": "获取货币供应量之月度数据",
+    "file": "0242_货币供应量月.md",
+    "category": "宏观经济"
+  },
+  "cn_ppi": {
+    "title": "工业生产者出厂价格指数PPI",
+    "doc_id": 245,
+    "description": "获取PPI工业生产者出厂价格指数数据",
+    "file": "0245_工业生产者出厂价格指数PPI.md",
+    "category": "宏观经济"
+  },
+  "cb_price_chg": {
+    "title": "可转债转股价变动",
+    "doc_id": 246,
+    "description": "获取可转债转股价变动",
+    "file": "0246_可转债转股价变动.md",
+    "category": "债券/可转债"
+  },
+  "cb_share": {
+    "title": "可转债转股结果",
+    "doc_id": 247,
+    "description": "获取可转债转股结果",
+    "file": "0247_可转债转股结果.md",
+    "category": "债券/可转债"
+  },
+  "hk_tradecal": {
+    "title": "港股交易日历",
+    "doc_id": 250,
+    "description": "获取交易日历",
+    "file": "0250_港股交易日历.md",
+    "category": "港股数据"
+  },
+  "us_basic": {
+    "title": "美股基础信息",
+    "doc_id": 252,
+    "description": "获取美股列表信息",
+    "file": "0252_美股基础信息.md",
+    "category": "美股数据"
+  },
+  "us_tradecal": {
+    "title": "美股交易日历",
+    "doc_id": 253,
+    "description": "获取美股交易日历信息",
+    "file": "0253_美股交易日历.md",
+    "category": "美股数据"
+  },
+  "us_daily": {
+    "title": "美股日线行情",
+    "doc_id": 254,
+    "description": "获取美股行情（未复权），包括全部股票全历史行情，以及重要的市场和估值指标",
+    "file": "0254_美股日线行情.md",
+    "category": "美股数据"
+  },
+  "bak_daily": {
+    "title": "备用行情",
+    "doc_id": 255,
+    "description": "获取备用行情，包括特定的行情指标(数据从2017年中左右开始，早期有几天数据缺失，近期正常)",
+    "file": "0255_备用行情.md",
+    "category": "沪深股票"
+  },
+  "repo_daily": {
+    "title": "债券回购日行情",
+    "doc_id": 256,
+    "description": "债券回购日行情",
+    "file": "0256_债券回购日行情.md",
+    "category": "债券/可转债"
+  },
+  "ths_index": {
+    "title": "同花顺行业概念板块",
+    "doc_id": 259,
+    "description": "获取同花顺板块指数。注：数据版权归属同花顺，如做商业用途，请主动联系同花顺，如需帮助请联系微信：waditu\\_a",
+    "file": "0259_同花顺行业概念板块.md",
+    "category": "概念板块"
+  },
+  "ths_daily": {
+    "title": "同花顺概念和行业指数行情",
+    "doc_id": 260,
+    "description": "获取同花顺板块指数行情。注：数据版权归属同花顺，如做商业用途，请主动联系同花顺，如需帮助请联系微信：waditu\\_a",
+    "file": "0260_同花顺概念和行业指数行情.md",
+    "category": "概念板块"
+  },
+  "ths_member": {
+    "title": "同花顺行业概念成分",
+    "doc_id": 261,
+    "description": "获取同花顺概念板块成分列表注：数据版权归属同花顺，如做商业用途，请主动联系同花顺。",
+    "file": "0261_同花顺行业概念成分.md",
+    "category": "概念板块"
+  },
+  "bak_basic": {
+    "title": "股票历史列表",
+    "doc_id": 262,
+    "description": "获取备用基础列表，数据从2016年开始",
+    "file": "0262_股票历史列表.md",
+    "category": "沪深股票"
+  },
+  "fund_sales_ratio": {
+    "title": "各渠道公募基金销售保有规模占比",
+    "doc_id": 265,
+    "description": "获取各渠道公募基金销售保有规模占比数据，年度更新",
+    "file": "0265_各渠道公募基金销售保有规模占比.md",
+    "category": "基金数据"
+  },
+  "fund_sales_vol": {
+    "title": "销售机构公募基金销售保有规模",
+    "doc_id": 266,
+    "description": "获取销售机构公募基金销售保有规模数据，本数据从2021年Q1开始公布，季度更新",
+    "file": "0266_销售机构公募基金销售保有规模.md",
+    "category": "基金数据"
+  },
+  "broker_recommend": {
+    "title": "券商月度金股",
+    "doc_id": 267,
+    "description": "获取券商月度金股，一般1日~3日内更新当月数据",
+    "file": "0267_券商月度金股.md",
+    "category": "市场参考"
+  },
+  "cb_call": {
+    "title": "可转债赎回信息",
+    "doc_id": 269,
+    "description": "获取可转债到期赎回、强制赎回等信息。数据来源于公开披露渠道，供个人和机构研究使用，请不要用于数据商业目的。",
+    "file": "0269_可转债赎回信息.md",
+    "category": "债券/可转债"
+  },
+  "ccass_hold_detail": {
+    "title": "中央结算系统持股明细",
+    "doc_id": 274,
+    "description": "获取中央结算系统机构席位持股明细，数据覆盖**全历史**，根据交易所披露时间，当日数据在下一交易日早上9点前完成",
+    "file": "0274_中央结算系统持股明细.md",
+    "category": "市场参考"
+  },
+  "stk_surv": {
+    "title": "机构调研数据",
+    "doc_id": 275,
+    "description": "获取上市公司机构调研记录数据",
+    "file": "0275_机构调研数据.md",
+    "category": "沪深股票"
+  },
+  "sge_basic": {
+    "title": "上海黄金基础信息",
+    "doc_id": 284,
+    "description": "获取上海黄金交易所现货合约基础信息",
+    "file": "0284_上海黄金基础信息.md",
+    "category": "黄金现货"
+  },
+  "sge_daily": {
+    "title": "上海黄金现货日行情",
+    "doc_id": 285,
+    "description": "获取上海黄金交易所现货合约日线行情",
+    "file": "0285_上海黄金现货日行情.md",
+    "category": "黄金现货"
+  },
+  "report_rc": {
+    "title": "券商盈利预测",
+    "doc_id": 292,
+    "description": "获取券商（卖方）每天研报的盈利预测数据，数据从2010年开始，每晚19~22点更新当日数据",
+    "file": "0292_券商盈利预测.md",
+    "category": "市场参考"
+  },
+  "cyq_perf": {
+    "title": "每日筹码及胜率",
+    "doc_id": 293,
+    "description": "获取A股每日筹码平均成本和胜率情况，每天18~19点左右更新，数据从2018年开始",
+    "file": "0293_每日筹码及胜率.md",
+    "category": "市场参考"
+  },
+  "cyq_chips": {
+    "title": "每日筹码分布",
+    "doc_id": 294,
+    "description": "获取A股每日的筹码分布情况，提供各价位占比，数据从2018年开始，每天18~19点之间更新当日数据",
+    "file": "0294_每日筹码分布.md",
+    "category": "市场参考"
+  },
+  "ccass_hold": {
+    "title": "中央结算系统持股统计",
+    "doc_id": 295,
+    "description": "获取中央结算系统持股汇总数据，覆盖全部历史数据，根据交易所披露时间，当日数据在下一交易日早上9点前完成入库",
+    "file": "0295_中央结算系统持股统计.md",
+    "category": "市场参考"
+  },
+  "limit_list_d": {
+    "title": "涨跌停和炸板数据",
+    "doc_id": 298,
+    "description": "获取A股每日涨跌停、炸板数据情况，数据从2020年开始（不提供ST股票的统计）",
+    "file": "0298_涨跌停和炸板数据.md",
+    "category": "沪深股票"
+  },
+  "hk_mins": {
+    "title": "港股分钟行情",
+    "doc_id": 304,
+    "description": "港股分钟数据，支持1min/5min/15min/30min/60min行情，提供Python SDK和 http Restful API两种方式",
+    "file": "0304_港股分钟行情.md",
+    "category": "港股数据"
+  },
+  "cb_rate": {
+    "title": "可转债票面利率",
+    "doc_id": 305,
+    "description": "获取可转债票面利率",
+    "file": "0305_可转债票面利率.md",
+    "category": "债券/可转债"
+  },
+  "ci_daily": {
+    "title": "中信行业指数日行情",
+    "doc_id": 308,
+    "description": "获取中信行业指数日线行情",
+    "file": "0308_中信行业指数日行情.md",
+    "category": "指数数据"
+  },
+  "sf_month": {
+    "title": "社融增量月度",
+    "doc_id": 310,
+    "description": "获取月度社会融资数据",
+    "file": "0310_社融增量月度.md",
+    "category": "宏观经济"
+  },
+  "hm_list": {
+    "title": "市场游资最全名录",
+    "doc_id": 311,
+    "description": "获取游资分类名录信息",
+    "file": "0311_市场游资最全名录.md",
+    "category": "市场参考"
+  },
+  "hm_detail": {
+    "title": "游资交易每日明细",
+    "doc_id": 312,
+    "description": "获取每日游资交易明细，数据开始于2022年8。游资分类名录，请点击[游资名录](https://tushare.pro/document/2?doc_id=311)",
+    "file": "0312_游资交易每日明细.md",
+    "category": "市场参考"
+  },
+  "cn_pmi": {
+    "title": "采购经理指数PMI",
+    "doc_id": 325,
+    "description": "采购经理人指数",
+    "file": "0325_采购经理指数PMI.md",
+    "category": "宏观经济"
+  },
+  "margin_secs": {
+    "title": "融资融券标的盘前",
+    "doc_id": 326,
+    "description": "获取沪深京三大交易所融资融券标的（包括ETF），每天盘前更新",
+    "file": "0326_融资融券标的盘前.md",
+    "category": "市场参考"
+  },
+  "sw_daily": {
+    "title": "申万行业指数日行情",
+    "doc_id": 327,
+    "description": "获取申万行业日线行情（默认是申万2021版行情）",
+    "file": "0327_申万行业指数日行情.md",
+    "category": "指数数据"
+  },
+  "stk_factor_pro": {
+    "title": "股票技术面因子",
+    "doc_id": 328,
+    "description": "获取股票每日技术面因子数据，用于跟踪股票当前走势情况，数据由Tushare社区自产，覆盖全历史；输出参数\\_bfq表示不复权，\\_qfq表示前复权 \\_hfq表示后复权，描述中说明了因子的默认传参，如需要特殊参数或者更多因子可以联系管理员评",
+    "file": "0328_股票技术面因子.md",
+    "category": "沪深股票"
+  },
+  "stk_premarket": {
+    "title": "每日股本盘前",
+    "doc_id": 329,
+    "description": "每日开盘前获取当日股票的股本情况，包括总股本和流通股本，涨跌停价格等。",
+    "file": "0329_每日股本盘前.md",
+    "category": "沪深股票"
+  },
+  "slb_len": {
+    "title": "转融资交易汇总",
+    "doc_id": 331,
+    "description": "转融通融资汇总",
+    "file": "0331_转融资交易汇总.md",
+    "category": "市场参考"
+  },
+  "index_member_all": {
+    "title": "申万行业成分分级",
+    "doc_id": 335,
+    "description": "按三级分类提取申万行业成分，可提供某个分类的所有成分，也可按股票代码提取所属分类，参数灵活",
+    "file": "0335_申万行业成分分级.md",
+    "category": "指数数据"
+  },
+  "stk_weekly_monthly": {
+    "title": "周月线行情每日更新",
+    "doc_id": 336,
+    "description": "股票周/月线行情(每日更新)",
+    "file": "0336_周月线行情每日更新.md",
+    "category": "沪深股票"
+  },
+  "fut_weekly_monthly": {
+    "title": "期货周月线行情",
+    "doc_id": 337,
+    "description": "期货周/月线行情(每日更新)",
+    "file": "0337_期货周月线行情.md",
+    "category": "期货数据"
+  },
+  "us_daily_adj": {
+    "title": "美股复权行情",
+    "doc_id": 338,
+    "description": "获取美股复权行情，支持美股全市场股票，提供股本、市值、复权因子和成交信息等多个数据指标",
+    "file": "0338_美股复权行情.md",
+    "category": "美股数据"
+  },
+  "hk_daily_adj": {
+    "title": "港股复权行情",
+    "doc_id": 339,
+    "description": "获取港股复权行情，提供股票股本、市值和成交及换手多个数据指标",
+    "file": "0339_港股复权行情.md",
+    "category": "港股数据"
+  },
+  "opt_mins": {
+    "title": "期权分钟行情",
+    "doc_id": 341,
+    "description": "获取全市场期权合约分钟数据，支持1min/5min/15min/30min/60min行情，提供Python SDK和 http Restful API两种方式。",
+    "file": "0341_期权分钟行情.md",
+    "category": "期权数据"
+  },
+  "moneyflow_ind_ths": {
+    "title": "行业资金流向THS",
+    "doc_id": 343,
+    "description": "获取同花顺行业资金流向，每日盘后更新",
+    "file": "0343_行业资金流向THS.md",
+    "category": "资金流向"
+  },
+  "moneyflow_ind_dc": {
+    "title": "板块资金流向DC",
+    "doc_id": 344,
+    "description": "获取东方财富板块资金流向，每天盘后更新",
+    "file": "0344_板块资金流向DC.md",
+    "category": "资金流向"
+  },
+  "moneyflow_mkt_dc": {
+    "title": "大盘资金流向DC",
+    "doc_id": 345,
+    "description": "获取东方财富大盘资金流向数据，每日盘后更新",
+    "file": "0345_大盘资金流向DC.md",
+    "category": "资金流向"
+  },
+  "moneyflow_ths": {
+    "title": "个股资金流向THS",
+    "doc_id": 348,
+    "description": "获取同花顺个股资金流向数据，每日盘后更新",
+    "file": "0348_个股资金流向THS.md",
+    "category": "资金流向"
+  },
+  "moneyflow_dc": {
+    "title": "个股资金流向DC",
+    "doc_id": 349,
+    "description": "获取东方财富个股资金流向数据，每日盘后更新，数据开始于20230911",
+    "file": "0349_个股资金流向DC.md",
+    "category": "资金流向"
+  },
+  "dc_index": {
+    "title": "东方财富概念板块",
+    "doc_id": 362,
+    "description": "获取东方财富每个交易日的概念板块数据，支持按日期查询",
+    "file": "0362_东方财富概念板块.md",
+    "category": "概念板块"
+  },
+  "dc_member": {
+    "title": "东方财富概念成分",
+    "doc_id": 363,
+    "description": "获取东方财富板块每日成分数据，可以根据概念板块代码和交易日期，获取历史成分",
+    "file": "0363_东方财富概念成分.md",
+    "category": "概念板块"
+  },
+  "stk_week_month_adj": {
+    "title": "周月线复权行情每日更新",
+    "doc_id": 365,
+    "description": "股票周/月线行情(复权--每日更新)",
+    "file": "0365_周月线复权行情每日更新.md",
+    "category": "沪深股票"
+  },
+  "ft_limit": {
+    "title": "期货合约涨跌停价格",
+    "doc_id": 368,
+    "description": "获取所有期货合约每天的涨跌停价格及最低保证金率，数据开始于2005年。",
+    "file": "0368_期货合约涨跌停价格.md",
+    "category": "期货数据"
+  },
+  "stk_mins": {
+    "title": "历史分钟",
+    "doc_id": 370,
+    "description": "获取A股分钟数据，支持1min/5min/15min/30min/60min行情，提供Python SDK和 http Restful API两种方式",
+    "file": "0370_历史分钟.md",
+    "category": "沪深股票"
+  },
+  "moneyflow_cnt_ths": {
+    "title": "板块资金流向THS",
+    "doc_id": 371,
+    "description": "获取同花顺概念板块每日资金流向",
+    "file": "0371_板块资金流向THS.md",
+    "category": "资金流向"
+  },
+  "rt_k": {
+    "title": "实时日线",
+    "doc_id": 372,
+    "description": "获取实时日k线行情，支持按股票代码及股票代码通配符一次性提取全部股票实时日k线行情",
+    "file": "0372_实时日线.md",
+    "category": "沪深股票"
+  },
+  "ci_index_member": {
+    "title": "中信行业成分",
+    "doc_id": 373,
+    "description": "按三级分类提取中信行业成分，可提供某个分类的所有成分，也可按股票代码提取所属分类，参数灵活",
+    "file": "0373_中信行业成分.md",
+    "category": "指数数据"
+  },
+  "rt_min": {
+    "title": "实时分钟",
+    "doc_id": 374,
+    "description": "获取全A股票实时分钟数据，包括1~60min",
+    "file": "0374_实时分钟.md",
+    "category": "沪深股票"
+  },
+  "bse_mapping": {
+    "title": "北交所新旧代码对照",
+    "doc_id": 375,
+    "description": "获取北交所股票代码变更后新旧代码映射表数据",
+    "file": "0375_北交所新旧代码对照.md",
+    "category": "沪深股票"
+  },
+  "etf_basic": {
+    "title": "ETF基本信息",
+    "doc_id": 385,
+    "description": "获取国内ETF基础信息，包括了QDII。数据来源与沪深交易所公开披露信息。",
+    "file": "0385_ETF基本信息.md",
+    "category": "基金数据"
+  },
+  "etf_index": {
+    "title": "ETF基准指数",
+    "doc_id": 386,
+    "description": "获取ETF基准指数列表信息",
+    "file": "0386_ETF基准指数.md",
+    "category": "基金数据"
+  },
+  "stk_mins__ETF历史分钟": {
+    "title": "ETF历史分钟",
+    "doc_id": 387,
+    "description": "获取ETF分钟数据，支持1min/5min/15min/30min/60min行情，提供Python SDK和 http Restful API两种方式",
+    "file": "0387_ETF历史分钟.md",
+    "category": "沪深股票"
+  },
+  "hk_fina_indicator": {
+    "title": "港股财务指标数据",
+    "doc_id": 388,
+    "description": "获取港股上市公司财务指标数据，为避免服务器压力，现阶段每次请求最多返回200条记录，可通过设置日期多次请求获取更多数据。",
+    "file": "0388_港股财务指标数据.md",
+    "category": "港股数据"
+  },
+  "hk_income": {
+    "title": "港股利润表",
+    "doc_id": 389,
+    "description": "获取港股上市公司财务利润表数据",
+    "file": "0389_港股利润表.md",
+    "category": "港股数据"
+  },
+  "hk_balancesheet": {
+    "title": "港股资产负债表",
+    "doc_id": 390,
+    "description": "获取港股上市公司资产负债表",
+    "file": "0390_港股资产负债表.md",
+    "category": "港股数据"
+  },
+  "hk_cashflow": {
+    "title": "港股现金流量表",
+    "doc_id": 391,
+    "description": "获取港股上市公司现金流量表数据",
+    "file": "0391_港股现金流量表.md",
+    "category": "港股数据"
+  },
+  "us_fina_indicator": {
+    "title": "美股财务指标数据",
+    "doc_id": 393,
+    "description": "获取美股上市公司财务指标数据，目前只覆盖主要美股和中概股。为避免服务器压力，现阶段每次请求最多返回200条记录，可通过设置日期多次请求获取更多数据。",
+    "file": "0393_美股财务指标数据.md",
+    "category": "美股数据"
+  },
+  "us_income": {
+    "title": "美股利润表",
+    "doc_id": 394,
+    "description": "获取美股上市公司财务利润表数据（目前只覆盖主要美股和中概股）",
+    "file": "0394_美股利润表.md",
+    "category": "美股数据"
+  },
+  "us_balancesheet": {
+    "title": "美股资产负债表",
+    "doc_id": 395,
+    "description": "获取美股上市公司资产负债表（目前只覆盖主要美股和中概股）",
+    "file": "0395_美股资产负债表.md",
+    "category": "美股数据"
+  },
+  "us_cashflow": {
+    "title": "美股现金流量表",
+    "doc_id": 396,
+    "description": "获取美股上市公司现金流量表数据（目前只覆盖主要美股和中概股）",
+    "file": "0396_美股现金流量表.md",
+    "category": "美股数据"
+  },
+  "stock_st": {
+    "title": "ST股票列表",
+    "doc_id": 397,
+    "description": "获取ST股票列表，可根据交易日期获取历史上每天的ST列表",
+    "file": "0397_ST股票列表.md",
+    "category": "沪深股票"
+  },
+  "stock_hsgt": {
+    "title": "沪深港通股票列表",
+    "doc_id": 398,
+    "description": "获取沪深港通股票列表",
+    "file": "0398_沪深港通股票列表.md",
+    "category": "沪深股票"
+  },
+  "stk_ah_comparison": {
+    "title": "AH股比价",
+    "doc_id": 399,
+    "description": "AH股比价数据，可根据交易日期获取历史",
+    "file": "0399_AH股比价.md",
+    "category": "沪深股票"
+  },
+  "npr": {
+    "title": "国家政策库",
+    "doc_id": 406,
+    "description": "获取国家行政机关公开披露的各类法规、条例政策、批复、通知等文本数据。",
+    "file": "0406_国家政策库.md",
+    "category": "宏观经济"
+  },
+  "etf_share_size": {
+    "title": "ETF份额规模",
+    "doc_id": 408,
+    "description": "获取沪深ETF每日份额和规模数据，能体现规模份额的变化，掌握ETF资金动向，同时提供每日净值和收盘价；数据指标是分批入库，建议在每日19点后提取；另外，涉及海外的ETF数据更新会晚一些属于正常情况。",
+    "file": "0408_ETF份额规模.md",
+    "category": "基金数据"
+  },
+  "research_report": {
+    "title": "券商研究报告",
+    "doc_id": 415,
+    "description": "获取券商研究报告-个股、行业等，历史数据从20170101开始提供，增量每天两次更新",
+    "file": "0415_券商研究报告.md",
+    "category": "市场参考"
+  },
+  "st": {
+    "title": "ST风险警示板股票",
+    "doc_id": 423,
+    "description": "ST风险警示板股票列表",
+    "file": "0423_ST风险警示板股票.md",
+    "category": "其他"
+  }
+}

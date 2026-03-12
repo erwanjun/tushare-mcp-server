@@ -1,0 +1,42 @@
+{
+  "name": "tushare-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for Tushare Pro financial data API — A-shares, indices, funds, futures, options, bonds, HK/US stocks, macroeconomics",
+  "keywords": [
+    "mcp",
+    "tushare",
+    "finance",
+    "stock",
+    "china",
+    "a-shares",
+    "financial-data",
+    "model-context-protocol"
+  ],
+  "author": "erwanjun",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/erwanjun/tushare-mcp-server.git"
+  },
+  "homepage": "https://github.com/erwanjun/tushare-mcp-server",
+  "bugs": {
+    "url": "https://github.com/erwanjun/tushare-mcp-server/issues"
+  },
+  "bin": {
+    "tushare-mcp-server": "./bin/cli.js"
+  },
+  "files": [
+    "bin/",
+    "server.py",
+    "build_index.py",
+    "crawl_docs.py",
+    "docs/",
+    "README.md",
+    "README_CN.md",
+    "LICENSE",
+    "requirements.txt"
+  ],
+  "engines": {
+    "node": ">=16"
+  }
+}
