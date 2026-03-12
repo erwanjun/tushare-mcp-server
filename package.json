@@ -1,6 +1,6 @@
 {
   "name": "tushare-mcp-server",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MCP server for Tushare Pro financial data API — A-shares, indices, funds, futures, options, bonds, HK/US stocks, macroeconomics",
   "keywords": [
     "mcp",
