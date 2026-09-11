@@ -13,7 +13,7 @@ import httpx
 from mcp.server.fastmcp import FastMCP
 
 # ── 配置 ──────────────────────────────────────────────────────────────
-TUSHARE_API_URL = "http://api.tushare.pro"
+TUSHARE_API_URL = "https://api.tushare.pro"
 
 # 支持 .env 文件加载 token
 def _load_env_token() -> str:
